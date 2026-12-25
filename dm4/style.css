@@ -1,0 +1,507 @@
+/* ********************************************************************************
+ *
+ * Global CSS classes
+ *
+ * $Id: global.default.css,v 1.4 2004/09/18 04:22:56 eb Exp $
+ *
+ * Copyright (c) 2004 A.Beisler <eb@subdevice.org> http://www.subdevice.org/
+ *
+ * This program is free software; you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation; either version 2 of the License, or
+ * (at your option) any later version.
+ *
+ * This program is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with this program; if not, write to the Free Software
+ * Foundation, Inc., 59 Temple Place, Suite 330, Boston, MA  02111-1307  USA
+ *
+ ******************************************************************************** */
+
+/* ********************************************************************************
+ * body and tables
+ ******************************************************************************** */
+body, table, th, td {
+	border: 0px;
+	padding: 0px;
+	margin-top: 0px;
+	margin-bottom: 0px;
+	color: #586575;
+	font-family: Verdana;
+	font-size: 10pt;
+	line-height: 10pt;
+	font-weight: normal;
+	text-align: left;
+	vertical-align: top;
+}
+
+body {
+	background-color: #64A8E4;
+}
+
+hr {
+	height: 1px;
+	border: 1px solid #000000;
+}
+
+fieldset {
+	border: 1px solid #000000;
+	padding: 10px;
+}
+
+legend {
+	color: #000000;
+}
+
+td.logo {
+	background-repeat: no-repeat;
+	background-position: center;
+}
+
+table.mainframe {
+	border: 1px #000000 solid;
+	background-color: #FFFFFF;
+}
+
+table.smallbox {
+	border: 1px #000000 solid;
+	background-color: #E2EDF7;
+	width: 150px;
+	color: 586575;
+}
+
+.smallbox th {
+	border-bottom: 1px #000000 solid;
+	padding: 2px;
+	background-color: #64A8E4;
+	font-size: 8pt;
+	line-height: 12pt;
+	font-weight: bold;
+	color: E2EDF7;
+}
+
+.smallbox td {
+	padding: 5px;
+	font-size: 8pt;
+	line-height: 12pt;
+}
+
+table.largebox {
+	border: 1px #000000 solid;
+	background-color: #E2EDF7;
+	width: 500px;
+}
+
+.largebox th {
+	border-bottom: 1px #000000 solid;
+	padding: 2px;
+	background-color: #E2EDF7;
+	font-size: 11pt;
+	line-height: 15pt;
+	font-weight: bold;
+	color: E2EDF7;
+}
+
+.largebox td {
+	padding: 5px;
+	font-size: 10pt;
+	line-height: 12pt;
+}
+
+.form td {
+	padding: 2px;
+	font-size: 8pt;
+}
+
+table.warning {
+	border: 1px #440000 solid;
+}
+
+.warning td {
+	padding: 2px;
+	color: #440000;
+	font-weight: bold;
+}
+
+table.message {
+	border: 1px #005522 solid;
+}
+
+.message td {
+	padding: 2px;
+	color: #005522;
+	font-weight: bold;
+}
+
+td.help {
+	border: 1px dashed #000000;
+	font-family: monospace;
+	font-style: italic;
+	text-align: center;
+}
+
+/* ********************************************************************************
+ * text
+ ******************************************************************************** */
+.notice {
+	font-style: italic;
+}
+
+.timestamp {
+	font-size: 8pt;
+	font-weight: bold;
+}
+
+.season {
+	font-size: 14pt;
+	line-height: 14pt;
+	font-weight: bold;
+}
+
+.module {
+	font-size: 13pt;
+	line-height: 12pt;
+	font-weight: bold;
+}
+
+.heading {
+	font-size: 11pt;
+	font-weight: bold;
+}
+
+.copyright {
+	font-size: 7pt;
+	text-align: center;
+}
+
+.coloured td {
+	background-color: #FFFFFF;
+}
+
+.timeframe td {
+	background-color: #666666;
+}
+
+a:link {text-decoration:none;font-weight: bold; color:#586575;}
+a:visited {text-decoration:none;font-weight: bold; color:#586575;}
+a:active {text-decoration:none;font-weight: bold; color:#586575;}
+a:hover {text-decoration:underline;font-weight: bold; color:#586575;}
+/* ********************************************************************************
+ * forms
+ ******************************************************************************** */
+input.text {
+	background: #9EC3E4;
+	border: 1px #000000 solid;
+	padding-left: 2px;
+	padding-right: 2px;
+	color: #586575;
+	font-family: Verdana;
+	font-size: 10px;
+	font-weight: bold;
+}
+
+input.submit {
+	background: #9EC3E4;
+	border: 1px #000000 solid;
+	padding-left: 0px;
+	padding-right: 0px;
+	color: #586575;
+	font-family: Verdana;
+	font-size: 10px;
+	font-weight: bold;
+}
+
+textarea {
+	background: #9EC3E4;
+	border: 1px #000000 solid;
+	padding-left: 2px;
+	padding-right: 2px;
+	color: #586575;
+	font-family: Verdana;
+	font-size: 10px;
+	font-weight: bold;
+}
+
+select {
+	background-color: #9EC3E4;
+	border: 1px #000000 solid;
+	padding-left: 2px;
+	padding-right: 2px;
+	color: #586575;
+	font-family: Verdana;
+	font-size: 10px;
+	font-weight: bold;
+}
+
+/* ********************************************************************************
+ * text bracket
+ ******************************************************************************** */
+table.text_bracket {
+	border: 1px #000000 solid;
+	padding: 0px;
+	background-color: E2EDF7;
+	color: 586575;
+}
+
+th.text_bracket {
+	border: 0px;
+	padding: 2px;
+	background-color: #000000;
+	color: #FFFFFF;
+	font-size: 8pt;
+	font-weight: bold;
+	text-align: center;
+}
+
+.text_bracket td {
+	border: 0px;
+	padding: 2px;
+	font-size: 8pt;
+	text-align: left;
+}
+
+table.text_round {
+	border: 0px;
+	padding: 0px;
+}
+
+th.text_round, th.text_actual_round {
+	border: 1px #000000 solid;
+	padding: 2px;
+	font-size: 8pt;
+	font-weight: bold;
+	text-align: center;
+}
+
+th.text_actual_round {
+	background-color: #B49798;
+}
+
+.text_round td {
+	border: 0px;
+	padding: 0px;
+	padding-right: 2px;
+	padding-left: 2px;
+	text-align: left;
+	line-height: 9pt;
+}
+
+.text_round a:link {
+	font-size: 8pt;
+	font-weight: normal;
+	text-decoration: none;
+	color: #000000;
+}
+
+.text_round a:visited {
+	font-size: 8pt;
+	font-weight: normal;
+	text-decoration: none;
+	color: #000000;
+}
+
+.text_round a:hover {
+	font-size: 8pt;
+	font-weight: normal;
+	text-decoration: underline;
+	color: #000000;
+}
+
+.text_round .played {
+	font-weight: bold;
+}
+
+.text_round .wo {
+	font-weight: bold;
+	color: #004400;
+}
+
+.text_round .bye {
+	font-weight: bold;
+	color: #004400;
+}
+
+.text_round .out {
+	font-weight: bold;
+	color: #660000;
+}
+
+/* ********************************************************************************
+ * table bracket
+ ******************************************************************************** */
+
+table.table_bracket {
+	border: 1px #000000 solid;
+	background-color: #E2EDF7;
+	color: #000000;
+	padding: 0px;
+}
+
+th.table_bracket {
+	padding: 2px;
+	background-color: #000000;
+	color: #FFFFFF;
+	font-size: 8pt;
+	font-weight: bold;
+	text-align: center;
+}
+
+.table_bracket td {
+	border: 0px;
+	padding: 0px;
+	text-align: center;
+	font-size: 8pt;
+	line-height: 8pt;
+}
+
+table.table_round {
+	border: 0px;
+	padding: 0px;
+}
+
+th.table_round, th.table_actual_round {
+	border: 1px #000000 solid;
+	padding: 2px;
+	font-size: 8pt;
+	font-weight: bold;
+	text-align: center;
+}
+
+th.table_actual_round {
+	background-color: #B49798;
+}
+
+.table_round td {
+	border: 0px;
+	padding: 0px;
+}
+
+td.pl1 {
+	border: 0px;
+	padding: 0px;
+	padding-left: 2px;
+	padding-right: 2px;
+	background-color: #A9A9A9;
+	color: #000000
+}
+
+td.pl2 {
+	border: 0px;
+	padding: 0px;
+	padding-left: 2px;
+	padding-right: 2px;
+	background-color: #939393;
+	color: #000000
+}
+
+td.v {
+	border: 0px;
+	padding: 0px;
+	background-color: #000000;
+	color: #FFFFFF;
+	vertical-align: middle;
+}
+
+.table_round a:link {
+	font-size: 8pt;
+	font-weight: normal;
+	text-decoration: none;
+	color: #FFFFFF;
+}
+
+.table_round a:visited {
+	font-size: 8pt;
+	font-weight: normal;
+	text-decoration: none;
+	color: #FFFFFF;
+}
+
+.table_round a:hover {
+	font-size: 8pt;
+	font-weight: normal;
+	text-decoration: underline;
+	color: #FFFFFF;
+}
+
+.table_round .played {
+	font-weight: bold;
+}
+
+.table_round .wo {
+	font-weight: bold;
+	color: #006600;
+}
+
+.table_round .bye {
+	font-weight: bold;
+	color: #006600;
+}
+
+.table_round .out {
+	font-weight: bold;
+	color: #990000;
+}
+
+/* ********************************************************************************
+ * graphic bracket
+ ******************************************************************************** */
+
+.match {
+	position: absolute;
+	width: 100px;
+	height: 39px;
+	border: solid 1px black;
+	background-color: #AAAAAA;
+}
+
+.con {
+	position: absolute;
+	width: 30px;
+	border-top: solid 1px black;
+	border-right: solid 1px black;
+	border-bottom: solid 1px black;
+}
+
+.match td {
+	font-size: 10px;
+	text-align: left;
+	color: #333333;
+	width: 100px;
+}
+
+td.key {
+	font-weight: bold;
+	text-align: center;
+	border-top: solid 1px black;
+	border-bottom: solid 1px black;
+}
+
+td.winner {
+	background-color: #333333;
+	color: #888888;
+}
+
+td.wo {
+	background-color: #006600;
+	color: #FFFFFF;
+}
+
+td.bye {
+	background-color: #006600;
+	color: #FFFFFF;
+}
+
+td.out {
+	background-color: #990000;
+	color: #FFFFFF;
+}
+
+body, table, th, td { font-family: Verdana, sans-serif }
+.season a { color: inherit; font: inherit; text-decoration: none }
+.season, .module { line-height: 1.4 }
+body { padding: 16px 0 }
+.smallbox th, .largebox th { background-color: #64A8E4 }
